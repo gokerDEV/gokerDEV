@@ -5,3 +5,4 @@ date,title,description
 2026-01-15T17:53:50+03:00,Search Engine Research,"Advanced data collection for my 3,000-query comparison of Google, Brave and Mojeek."
 2026-01-21,IEEE Access,My research paper on search engine ranking signals was accepted by IEEE Access.
 2026-01-31T06:36:22+03:00,qr-core & qr-code,Created zero-dependency TypeScript QR Code Model 2 encoder and minimal SVG generator repositories. https://github.com/gokerDEV/qr-core
+2026-02-01T23:33:11+03:00,DIAMOND,Published the engineering story behind my TypeScript QR toolchain with rounded corners and diagonal grouping. https://goker.me/qrcode
