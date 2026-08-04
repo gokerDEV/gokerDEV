@@ -37,3 +37,4 @@ date,title,description
 2026-07-25T18:37:11+03:00,gnostica.ai,Launched the bilingual Gnostica AI web platform integrated with Substack research updates. https://gnostica.ai
 2026-08-03,In Loving Memory of Husnu,My beloved cat Husnu passed away. Forever remembered.
 2026-08-03T21:20:20+03:00,tavla.be Release Preparation,Cleared the remaining code-side release blockers and prepared for signed builds and TestFlight testing.
+2026-08-05T00:57:51+03:00,Revocable Hash QR Invites,Designed revocable hash-based QR challenge codes so tavla.be players can share invites without exposing permanent profile URLs. https://tavla.be/ping/2026-08-05-rahatsiz-edilmeden-paylasilabilen-hash-qr-kodlari
