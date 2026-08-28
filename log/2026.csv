@@ -44,3 +44,4 @@ date,title,description
 2026-08-10T20:04:01+03:00,The One With Five Toes,Documented a five-toed Sultan/Brahma cross chick in my nature diary.
 2026-08-11T13:13:24+03:00,Reliable Uploads,"Added backpressure, atomic artifact reset, idempotent completion and recovery testing to Gnostica uploads."
 2026-08-19T13:13:38+03:00,Gnostica SaaS on evdeki,Deployed the first standalone Gnostica AI medical imaging SaaS application onto evdeki with automated PM2 and GitHub Actions pipelines.
+2026-08-28T18:43:45+03:00,HippoFast Fast Case,"Shipped the streamlined Fast Case workflow on Gnostica SaaS with resumable DICOM uploads, sequence compatibility checks and persistent NiiVue 3D views."
