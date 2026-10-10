@@ -49,3 +49,4 @@ date,title,description
 2026-09-07T22:18:22+03:00,Canonical Identity Card,Published a zero-dependency bilingual static profile and Schema.org knowledge graph source. https://github.com/gokerDEV/goker
 2026-09-13,Move-Bound In-Game Messaging,Anchored tavla.be chat messages directly to individual backgammon moves and match replay timelines. https://tavla.be/ping/2026-09-13-her-hamleye-baglanan-oyun-ici-mesajlar
 2026-09-30T01:04:03+03:00,Open Lobby & Humanoids,"Launched opt-in open player discovery, online challenge flows and scheduled humanoid bot opponents on tavla.be. https://tavla.be/ping/2026-09-30-acik-oyuncu-listesi-ve-online-meydan-okumalar"
+2026-10-10T23:44:04+03:00,Redis Runtime & MongoDB Archive,Engineered a packed-state action protocol and two-tier persistence moving live tavla.be matches through Redis into MongoDB archives. https://tavla.be/ping/2026-10-10-aktif-oyunlari-redis-ile-hizlandirip-mongoda-arsivlemek
