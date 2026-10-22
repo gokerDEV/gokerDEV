@@ -53,3 +53,4 @@ date,title,description
 2026-10-13T17:43:15+03:00,TUBITAK BiGG Seal of Excellence,Gnostica AI was awarded the Seal of Excellence and qualified for investment under the TUBITAK 1812 BiGG 2026-1 call. https://gnosticaai.substack.com/p/gnostica-ai-won-tubitak-bigg-investment
 2026-10-18,Match Replay Video Export,Built a match replay video exporter turning completed tavla.be games into shareable vertical social videos. https://tavla.be/ping/2026-10-18-tavla-oyununu-video-olarak-disari-aktarmak
 2026-10-19,Beni tavla,Released Beni tavla under my artist name tavla.be on digital music platforms. https://music.amazon.com.br/albums/B0HNVVJ5J8
+2026-10-22T13:06:27+03:00,tavla.be Star Wallet,Implemented an immutable ledger wallet and in-game star economy settled from match outcomes. https://tavla.be/ping/2026-10-22-yildiz-ekonomisi-ve-tavla-cuzdani
