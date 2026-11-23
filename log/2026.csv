@@ -60,3 +60,4 @@ date,title,description
 2026-11-12T19:01:03+03:00,ALT Local HTTPS Router,Open-sourced ALT for local-first HTTPS development and Caddy-safe macOS port-443 routing. https://github.com/gokerDEV/alt
 2026-11-14T20:14:21+03:00,Bullet Time Replay Milestones,"Added hit, double-dice and message timeline markers with selectable Bullet Time replay video export on tavla.be. https://tavla.be/ping/2026-11-14-action-bar-milestonelari-ve-bullet-time-video-export"
 2026-11-22,tavla.be Official Artist Channel,Shared the official music video and requested correction of the YouTube artist-name and channel mapping. https://support.google.com/youtube/thread/478670945
+2026-11-23T21:38:35+03:00,One-Handed Mobile Backgammon UX,"Solved 26.7pt mobile point touch friction with directional board swipes, corner turns and 800ms long-press undo gestures. https://tavla.be/ping/2026-11-23-tek-elle-tavla-ekran-boyutu-ve-gesture-cozumleri"
