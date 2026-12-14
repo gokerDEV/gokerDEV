@@ -66,3 +66,4 @@ date,title,description
 2026-12-09T16:33:48+03:00,Two-Way Match Safety Boundary,"Implemented server-enforced two-way user blocking across open lobby, QR invites, friendships and active matches on tavla.be. https://tavla.be/ping/2026-12-09-iki-yonlu-kullanici-engelleme-ve-oyun-guvenligi"
 2026-12-13,Goker MCP,Worked on connecting my personal websites to AI through an MCP-based Goker plugin.
 2026-12-14T20:39:58+03:00,KODKAFA API Overhaul on evdeki,Rebuilt the multi-year KODKAFA API architecture on NestJS and pure Zod in a single day and migrated live production onto evdeki.
+2026-12-15T00:24:40+03:00,nataly v0.2.0,Published the standalone Swiss Ephemeris Python library and CLI tool on PyPI under AGPL-3.0. https://github.com/gokerDEV/nataly
