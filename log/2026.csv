@@ -70,3 +70,4 @@ date,title,description
 2026-12-15,Natal Chart MCP,Tested natal chart generation through the Goker plugin.
 2026-12-16,Strata,Developed an interactive 3D prototype for exploring human anatomy layer by layer.
 2026-12-21T16:38:01+03:00,Physical Meets Digital,Designed 50mm stamp-perforated multi-QR print packs with instant pause and quota lifecycle for tavla.be players. https://tavla.be/ping/2026-12-21-pul-tasarimli-coklu-qr-kodlari-aninda-durdurma-ve-paket-kotalari
+2026-12-24T20:40:51+03:00,OAuth 2.1 & MCP Consent Flow,"Implemented headless PKCE OAuth 2.1, OIDC tokens and browser consent flows on KODKAFA API to authenticate Claude, ChatGPT and Goker MCP clients."
