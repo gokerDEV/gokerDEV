@@ -17,7 +17,7 @@ Computer engineer (PhD), graphic designer, photographer, gardener, and builder o
 
 - [**nataly**](https://github.com/gokerDEV/nataly) (`v0.4.0`, PyPI & CLI)  
   <a href="https://goker.art/natal">
-    <img src="https://goker.art/natal-poster-goker.png" alt="Custom Natal Chart Poster on goker.art" width="220" align="right" />
+    <img src="https://kodkafa.s3.eu-central-1.amazonaws.com/24326224313024533350524c2f333241656a462f344d732e2f4549546573784e39737a4f6d4863734c696246413033674738384b46666e6f7a375a79.webp" alt="Sample Natal Chart Poster (Jane Doe) on goker.art" width="220" align="right" />
   </a>
   High-precision Python library and CLI tool (`pip install nataly`) powered by Swiss Ephemeris for astrological natal chart calculations, planetary aspects, equatorial declinations, and transits. For interactive chart visuals, posters, and the Astera studio built on top of it, visit [**goker.art/natal**](https://goker.art/natal).
 
