@@ -80,3 +80,4 @@ date,title,description
 2026-12-26T19:02:18+03:00,Nataly and the Natal Poster,"Documented nataly v0.2.0 on PyPI, the retirement of Astera, plugin progress and a correction to the natal poster. https://goker.art/natal-chart-project-nataly-and-whats-next"
 2026-12-28,Developer Ecosystem,Planned GitHub authentication and developer service integration for Kodkafa and Goker Network.
 2026-12-29T01:00:04+03:00,ui.goker.dev,"Launched a central static UI registry for zero-dependency Web Components, coss ui, shadcn/ui and React Spectrum 2. https://ui.goker.dev"
+2026-12-29T19:18:00+03:00,CelebrityMeter,Started researching data sources to revive CelebrityMeter.
