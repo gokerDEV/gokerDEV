@@ -1,128 +1,145 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 304" width="920" height="304" role="img" aria-labelledby="wrap-title wrap-desc">
-  <title id="wrap-title">Goker Cebeci (@gokerDEV) — 2026 Engineering &amp; Shipping Wrapped</title>
-  <desc id="wrap-desc">2026 quantitative engineering summary: 1,559 GitHub contributions (518 public commits, 1,013 private contributions, 14 new repos), 512 Vercel deployments (Top 8% of Vercel deployers worldwide, building since 2019), 784+ GitHub stars and 195 forks across 56 public repos, 8,500+ npm/JSR/PyPI downloads, and 4 Gnostica AI awards including TUBITAK 1812 BiGG Seal of Excellence and Technostartup Badge.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 388" width="920" height="388" role="img" aria-labelledby="recap-title recap-desc">
+  <title id="recap-title">Goker Cebeci (@gokerDEV) — Engineering &amp; Shipping Recap (2024–2026)</title>
+  <desc id="recap-desc">Three-year GitHub and shipping overview (2024–2026): contributions 361 → 1,275 → 1,701, active days 134 → 149 → 198, longest streak 20d → 17d → 29d, 512 Vercel deployments (TOP 8%), 784 GitHub stars, and 8.5K+ npm/JSR/PyPI downloads.</desc>
   <defs>
     <style>
-      :root {
-        --bg: #f4f0e4;
-        --surface: #fbf9f2;
-        --border: #d8d1be;
-        --grid: #e7e1d0;
-        --ink: #191916;
-        --muted: #5f5c52;
-        --subtle: #858073;
-        --accent-gold-bg: #f6d365;
-        --accent-gold-ink: #191916;
-        --accent-teal: #245c5d;
-        --accent-teal-bg: #dfecec;
-        --bar-idle: #cfc8b4;
-        --bar-peak: #191916;
-      }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #111315;
-          --surface: #181b1f;
-          --border: #2b3036;
-          --grid: #1d2126;
-          --ink: #f4f0e4;
-          --muted: #a9a599;
-          --subtle: #78756b;
-          --accent-gold-bg: #e5b842;
-          --accent-gold-ink: #111315;
-          --accent-teal: #6fd0d2;
-          --accent-teal-bg: #193234;
-          --bar-idle: #31363d;
-          --bar-peak: #e5b842;
-        }
-      }
-      .bg { fill: var(--bg); stroke: var(--border); stroke-width: 1.5; }
-      .card { fill: var(--surface); stroke: var(--border); stroke-width: 1; }
-      .grid-line { stroke: var(--grid); stroke-width: 1; stroke-dasharray: 2 4; }
+      .bg { fill: #f4f0e4; stroke: #d8d1be; stroke-width: 1.5; }
+      .card { fill: #fbf9f2; stroke: #d8d1be; stroke-width: 1; }
+      .grid-line { stroke: #e7e1d0; stroke-width: 1; stroke-dasharray: 2 4; }
+      .row-line { stroke: #ece7d9; stroke-width: 1; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
-      .ink { fill: var(--ink); }
-      .muted { fill: var(--muted); }
-      .subtle { fill: var(--subtle); }
-      .gold-pill { fill: var(--accent-gold-bg); }
-      .gold-ink { fill: var(--accent-gold-ink); }
-      .teal-pill { fill: var(--accent-teal-bg); }
-      .teal-ink { fill: var(--accent-teal); }
-      .bar-idle { fill: var(--bar-idle); }
-      .bar-peak { fill: var(--bar-peak); }
+      .ink { fill: #191916; }
+      .muted { fill: #5f5c52; }
+      .subtle { fill: #858073; }
+      .gold-pill { fill: #f6d365; }
+      .gold-ink { fill: #191916; }
+      .teal-pill { fill: #d9ece8; }
+      .teal-ink { fill: #1d5b56; }
+      .bar-prev { fill: #dcd5c2; }
+      .bar-curr { fill: #5f5c52; }
+      .bar-peak { fill: #1d5b56; }
+      @media (prefers-color-scheme: dark) {
+        .bg { fill: #111315; stroke: #2b3036; }
+        .card { fill: #181b1f; stroke: #2b3036; }
+        .grid-line { stroke: #1f2429; }
+        .row-line { stroke: #23282e; }
+        .ink { fill: #f4f0e4; }
+        .muted { fill: #a9a599; }
+        .subtle { fill: #78756b; }
+        .gold-pill { fill: #e5b842; }
+        .gold-ink { fill: #111315; }
+        .teal-pill { fill: #173432; }
+        .teal-ink { fill: #6fd0c6; }
+        .bar-prev { fill: #2a3037; }
+        .bar-curr { fill: #8c887d; }
+        .bar-peak { fill: #e5b842; }
+      }
     </style>
   </defs>
 
-  <!-- Blueprint Archival Frame -->
-  <rect class="bg" x="1" y="1" width="918" height="302" rx="10" />
-  <line class="grid-line" x1="24" y1="54" x2="896" y2="54" />
-  <line class="grid-line" x1="24" y1="254" x2="896" y2="254" />
+  <!-- Archival Frame -->
+  <rect class="bg" x="1" y="1" width="918" height="386" rx="10" />
+  <line class="grid-line" x1="24" y1="52" x2="896" y2="52" />
+  <line class="grid-line" x1="24" y1="342" x2="896" y2="342" />
 
-  <!-- Top Header -->
-  <circle cx="32" cy="28" r="4.5" class="bar-peak" />
-  <text x="46" y="32" class="mono ink" font-size="12" font-weight="700" letter-spacing="0.8">2026 ENGINEERING &amp; SHIPPING WRAPPED</text>
-  <text x="342" y="32" class="mono muted" font-size="11.5">·  Goker Cebeci (@gokerDEV)</text>
+  <!-- Header -->
+  <circle cx="32" cy="27" r="4.5" class="bar-peak" />
+  <text x="46" y="31" class="mono ink" font-size="12" font-weight="700" letter-spacing="0.8">ACTIVITY &amp; SHIPPING · 2024 – 2026</text>
+  <text x="334" y="31" class="mono muted" font-size="11.5">·  @gokerDEV</text>
 
-  <rect x="652" y="15" width="244" height="25" rx="5" class="card" />
-  <text x="774" y="31.5" text-anchor="middle" class="mono muted" font-size="10.5" font-weight="600" letter-spacing="0.4">25+ YRS CODING · GITHUB SINCE 2010</text>
+  <rect x="688" y="14" width="208" height="24" rx="5" class="card" />
+  <text x="792" y="29.5" text-anchor="middle" class="mono muted" font-size="10" font-weight="600" letter-spacing="0.4">GITHUB SINCE 2010 · 16 YRS</text>
 
-  <!-- Card 1: GitHub 2026 -->
-  <g transform="translate(24, 70)">
-    <rect class="card" x="0" y="0" width="206" height="168" rx="8" />
-    <text x="16" y="26" class="mono subtle" font-size="10.5" font-weight="700" letter-spacing="0.6">GITHUB 2026 OUTPUT</text>
-    <text x="16" y="76" class="sans ink" font-size="40" font-weight="800" letter-spacing="-1">1,559</text>
-    <rect x="16" y="88" width="138" height="20" rx="4" class="teal-pill" />
-    <text x="24" y="101.5" class="mono teal-ink" font-size="10" font-weight="700">16-YR PERSONAL PEAK</text>
-    <text x="16" y="130" class="sans muted" font-size="11.5">518 public + 1,013 private</text>
-    <text x="16" y="148" class="mono subtle" font-size="10.5">14 new repos · 2,823 in 25–26</text>
-  </g>
+  <!-- Left Panel: 3-Year GitHub Progression & Monthly Rhythm -->
+  <g transform="translate(24, 66)">
+    <rect class="card" x="0" y="0" width="436" height="262" rx="8" />
+    <text x="16" y="24" class="mono subtle" font-size="10" font-weight="700" letter-spacing="0.7">GITHUB ACTIVITY</text>
+    <text x="212" y="24" text-anchor="end" class="mono subtle" font-size="9.5" font-weight="600">2024</text>
+    <text x="278" y="24" text-anchor="end" class="mono subtle" font-size="9.5" font-weight="600">2025</text>
+    <text x="348" y="24" text-anchor="end" class="mono ink" font-size="9.5" font-weight="700">2026</text>
+    <text x="391" y="24" text-anchor="middle" class="mono subtle" font-size="9">25→26</text>
 
-  <!-- Card 2: Vercel Wrapped 2026 -->
-  <g transform="translate(246, 70)">
-    <rect class="card" x="0" y="0" width="206" height="168" rx="8" />
-    <text x="16" y="26" class="mono subtle" font-size="10.5" font-weight="700" letter-spacing="0.6">VERCEL WRAPPED 2026</text>
-    <text x="16" y="76" class="sans ink" font-size="40" font-weight="800" letter-spacing="-1">512</text>
-    <rect x="16" y="88" width="136" height="20" rx="4" class="gold-pill" />
-    <text x="24" y="101.5" class="mono gold-ink" font-size="10" font-weight="700">▲ TOP 8% DEPLOYER</text>
-    <text x="16" y="130" class="sans muted" font-size="11.5">12 prod projects · 250 in Jun</text>
-    <!-- Mini monthly deployment bar chart matching Vercel Wrapped -->
-    <g transform="translate(16, 138)">
-      <rect x="0"   y="10" width="11" height="6"  rx="1" class="bar-idle" />
-      <rect x="15"  y="14" width="11" height="2"  rx="1" class="bar-idle" />
-      <rect x="30"  y="13" width="11" height="3"  rx="1" class="bar-idle" />
-      <rect x="45"  y="13" width="11" height="3"  rx="1" class="bar-idle" />
-      <rect x="60"  y="13" width="11" height="3"  rx="1" class="bar-idle" />
-      <rect x="75"  y="0"  width="11" height="16" rx="1" class="bar-peak" />
-      <rect x="90"  y="12" width="11" height="4"  rx="1" class="bar-idle" />
-      <rect x="105" y="13" width="11" height="3"  rx="1" class="bar-idle" />
-      <rect x="120" y="7"  width="11" height="9"  rx="1" class="bar-idle" />
-      <rect x="135" y="11" width="11" height="5"  rx="1" class="bar-idle" />
-      <rect x="150" y="9"  width="11" height="7"  rx="1" class="bar-idle" />
+    <g transform="translate(16, 44)">
+      <line x1="0" y1="-9" x2="404" y2="-9" class="row-line" />
+      <text x="0" y="9" class="mono muted" font-size="10" font-weight="600" letter-spacing="0.3">CONTRIBUTIONS</text>
+      <text x="196" y="9" text-anchor="end" class="mono subtle" font-size="11">361</text>
+      <text x="262" y="9" text-anchor="end" class="mono subtle" font-size="11">1,275</text>
+      <text x="332" y="9" text-anchor="end" class="mono ink" font-size="12.5" font-weight="700">1,701</text>
+      <rect x="346" y="-4" width="58" height="18" rx="4" class="teal-pill" />
+      <text x="375" y="8.5" text-anchor="middle" class="mono teal-ink" font-size="9.5" font-weight="700">+33%</text><line x1="0" y1="19" x2="404" y2="19" class="row-line" />
+      <text x="0" y="37" class="mono muted" font-size="10" font-weight="600" letter-spacing="0.3">PUBLIC COMMITS</text>
+      <text x="196" y="37" text-anchor="end" class="mono subtle" font-size="11">52</text>
+      <text x="262" y="37" text-anchor="end" class="mono subtle" font-size="11">208</text>
+      <text x="332" y="37" text-anchor="end" class="mono ink" font-size="12.5" font-weight="700">642</text>
+      <rect x="346" y="24" width="58" height="18" rx="4" class="teal-pill" />
+      <text x="375" y="36.5" text-anchor="middle" class="mono teal-ink" font-size="9.5" font-weight="700">+209%</text><line x1="0" y1="47" x2="404" y2="47" class="row-line" />
+      <text x="0" y="65" class="mono muted" font-size="10" font-weight="600" letter-spacing="0.3">ACTIVE DAYS</text>
+      <text x="196" y="65" text-anchor="end" class="mono subtle" font-size="11">134d</text>
+      <text x="262" y="65" text-anchor="end" class="mono subtle" font-size="11">149d</text>
+      <text x="332" y="65" text-anchor="end" class="mono ink" font-size="12.5" font-weight="700">198d</text>
+      <rect x="346" y="52" width="58" height="18" rx="4" class="teal-pill" />
+      <text x="375" y="64.5" text-anchor="middle" class="mono teal-ink" font-size="9.5" font-weight="700">+33%</text><line x1="0" y1="75" x2="404" y2="75" class="row-line" />
+      <text x="0" y="93" class="mono muted" font-size="10" font-weight="600" letter-spacing="0.3">LONGEST STREAK</text>
+      <text x="196" y="93" text-anchor="end" class="mono subtle" font-size="11">20d</text>
+      <text x="262" y="93" text-anchor="end" class="mono subtle" font-size="11">17d</text>
+      <text x="332" y="93" text-anchor="end" class="mono ink" font-size="12.5" font-weight="700">29d</text>
+      <rect x="346" y="80" width="58" height="18" rx="4" class="teal-pill" />
+      <text x="375" y="92.5" text-anchor="middle" class="mono teal-ink" font-size="9.5" font-weight="700">+71%</text>
+    </g>
+
+    <line x1="16" y1="166" x2="420" y2="166" class="row-line" />
+    <text x="16" y="182" class="mono subtle" font-size="9.5" font-weight="600" letter-spacing="0.5">MONTHLY RHYTHM</text>
+    <rect x="288" y="174" width="8" height="8" rx="1.5" class="bar-prev" />
+    <text x="300" y="181.5" class="mono subtle" font-size="9">2025</text>
+    <rect x="336" y="174" width="8" height="8" rx="1.5" class="bar-curr" />
+    <text x="348" y="181.5" class="mono subtle" font-size="9">2026</text>
+    <rect x="384" y="174" width="8" height="8" rx="1.5" class="bar-peak" />
+    <text x="396" y="181.5" class="mono subtle" font-size="9">Peak</text>
+
+    <g transform="translate(18, 190)">
+      <rect x="0" y="52" width="9" height="2" rx="1.5" class="bar-prev" /><rect x="11" y="34" width="13" height="20" rx="1.5" class="bar-curr" /><text x="12" y="68" text-anchor="middle" class="mono subtle" font-size="9">Jan</text><rect x="33" y="49" width="9" height="5" rx="1.5" class="bar-prev" /><rect x="44" y="52" width="13" height="2" rx="1.5" class="bar-curr" /><text x="45" y="68" text-anchor="middle" class="mono subtle" font-size="9">Feb</text><rect x="66" y="47" width="9" height="7" rx="1.5" class="bar-prev" /><rect x="77" y="40" width="13" height="14" rx="1.5" class="bar-curr" /><text x="78" y="68" text-anchor="middle" class="mono subtle" font-size="9">Mar</text><rect x="99" y="16" width="9" height="38" rx="1.5" class="bar-prev" /><rect x="110" y="47" width="13" height="7" rx="1.5" class="bar-curr" /><text x="111" y="68" text-anchor="middle" class="mono subtle" font-size="9">Apr</text><rect x="132" y="42" width="9" height="12" rx="1.5" class="bar-prev" /><rect x="143" y="52" width="13" height="2" rx="1.5" class="bar-curr" /><text x="144" y="68" text-anchor="middle" class="mono subtle" font-size="9">May</text><rect x="165" y="36" width="9" height="18" rx="1.5" class="bar-prev" /><rect x="176" y="18" width="13" height="36" rx="1.5" class="bar-curr" /><text x="177" y="68" text-anchor="middle" class="mono subtle" font-size="9">Jun</text><rect x="198" y="35" width="9" height="19" rx="1.5" class="bar-prev" /><rect x="209" y="10" width="13" height="44" rx="1.5" class="bar-curr" /><text x="210" y="68" text-anchor="middle" class="mono subtle" font-size="9">Jul</text><rect x="231" y="46" width="9" height="8" rx="1.5" class="bar-prev" /><rect x="242" y="37" width="13" height="17" rx="1.5" class="bar-curr" /><text x="243" y="68" text-anchor="middle" class="mono subtle" font-size="9">Aug</text><rect x="264" y="52" width="9" height="2" rx="1.5" class="bar-prev" /><rect x="275" y="42" width="13" height="12" rx="1.5" class="bar-curr" /><text x="276" y="68" text-anchor="middle" class="mono subtle" font-size="9">Sep</text><rect x="297" y="41" width="9" height="13" rx="1.5" class="bar-prev" /><rect x="308" y="48" width="13" height="6" rx="1.5" class="bar-curr" /><text x="309" y="68" text-anchor="middle" class="mono subtle" font-size="9">Oct</text><rect x="330" y="18" width="9" height="36" rx="1.5" class="bar-prev" /><rect x="341" y="35" width="13" height="19" rx="1.5" class="bar-curr" /><text x="342" y="68" text-anchor="middle" class="mono subtle" font-size="9">Nov</text><rect x="363" y="36" width="9" height="18" rx="1.5" class="bar-prev" /><rect x="374" y="0" width="13" height="54" rx="1.5" class="bar-peak" /><text x="375" y="68" text-anchor="middle" class="mono subtle" font-size="9">Dec</text>
     </g>
   </g>
 
-  <!-- Card 3: Open-Source Footprint -->
-  <g transform="translate(468, 70)">
-    <rect class="card" x="0" y="0" width="206" height="168" rx="8" />
-    <text x="16" y="26" class="mono subtle" font-size="10.5" font-weight="700" letter-spacing="0.6">OPEN-SOURCE IMPACT</text>
-    <text x="16" y="76" class="sans ink" font-size="40" font-weight="800" letter-spacing="-1">784 ★</text>
-    <rect x="16" y="88" width="150" height="20" rx="4" class="teal-pill" />
-    <text x="24" y="101.5" class="mono teal-ink" font-size="10" font-weight="700">ZERO-DEPENDENCY OSS</text>
-    <text x="16" y="130" class="sans muted" font-size="11.5">56 public repos · 195 forks</text>
-    <text x="16" y="148" class="mono subtle" font-size="10.5">8.5K+ npm / JSR / PyPI dl</text>
+  <!-- Right Panel: Shipping, OSS, Packages, Longevity + Stack -->
+  <g transform="translate(474, 66)">
+    <!-- Card 1: Vercel Deployments -->
+    <rect class="card" x="0" y="0" width="204" height="92" rx="8" />
+    <text x="14" y="21" class="mono subtle" font-size="9.5" font-weight="700" letter-spacing="0.6">VERCEL 2026</text>
+    <text x="14" y="54" class="sans ink" font-size="28" font-weight="800" letter-spacing="-0.6">512</text>
+    <rect x="94" y="34" width="96" height="19" rx="4" class="gold-pill" />
+    <text x="142" y="47" text-anchor="middle" class="mono gold-ink" font-size="9.5" font-weight="700">▲ TOP 8%</text>
+    <text x="14" y="76" class="sans muted" font-size="10.5">12 projects · peak Jun (250)</text>
+
+    <!-- Card 2: Open Source -->
+    <rect class="card" x="218" y="0" width="204" height="92" rx="8" />
+    <text x="232" y="21" class="mono subtle" font-size="9.5" font-weight="700" letter-spacing="0.6">OPEN SOURCE</text>
+    <text x="232" y="54" class="sans ink" font-size="28" font-weight="800" letter-spacing="-0.6">784 ★</text>
+    <text x="232" y="76" class="sans muted" font-size="10.5">56 public repos · 195 forks</text>
+
+    <!-- Card 3: Package Registries -->
+    <rect class="card" x="0" y="104" width="204" height="86" rx="8" />
+    <text x="14" y="125" class="mono subtle" font-size="9.5" font-weight="700" letter-spacing="0.6">PACKAGES (2026)</text>
+    <text x="14" y="156" class="sans ink" font-size="26" font-weight="800" letter-spacing="-0.5">8.5K+</text>
+    <text x="14" y="175" class="mono muted" font-size="10">npm · JSR · PyPI</text>
+
+    <!-- Card 4: Longevity -->
+    <rect class="card" x="218" y="104" width="204" height="86" rx="8" />
+    <text x="232" y="125" class="mono subtle" font-size="9.5" font-weight="700" letter-spacing="0.6">REPO LONGEVITY</text>
+    <text x="232" y="156" class="sans ink" font-size="26" font-weight="800" letter-spacing="-0.5">12 repos</text>
+    <text x="232" y="175" class="sans muted" font-size="10.5">10+ yrs old, active in 2026</text>
+
+    <!-- Stack Card -->
+    <rect class="card" x="0" y="202" width="422" height="60" rx="8" />
+    <text x="14" y="220" class="mono subtle" font-size="9.5" font-weight="700" letter-spacing="0.6">2026 PUBLIC STACK (BYTE-WEIGHTED)</text>
+    <g transform="translate(14, 228)">
+      <rect x="0.0" y="0" width="273.7" height="8" rx="1.5" fill="#3178c6" /><rect x="273.7" y="0" width="37.6" height="8" rx="1.5" fill="#3572A5" /><rect x="311.3" y="0" width="35.6" height="8" rx="1.5" fill="#00ADD8" /><rect x="346.8" y="0" width="27.6" height="8" rx="1.5" fill="#e34c26" /><rect x="374.4" y="0" width="17.6" height="8" rx="1.5" fill="#663399" />
+      <circle cx="4.0" cy="22" r="3.5" fill="#3178c6" /><text x="12.0" y="25.5" class="mono muted" font-size="9">TypeScript 69%</text><circle cx="104.4" cy="22" r="3.5" fill="#3572A5" /><text x="112.4" y="25.5" class="mono muted" font-size="9">Python 9%</text><circle cx="176.8" cy="22" r="3.5" fill="#00ADD8" /><text x="184.8" y="25.5" class="mono muted" font-size="9">Go 9%</text><circle cx="226.8" cy="22" r="3.5" fill="#e34c26" /><text x="234.8" y="25.5" class="mono muted" font-size="9">HTML 7%</text><circle cx="288.0" cy="22" r="3.5" fill="#663399" /><text x="296.0" y="25.5" class="mono muted" font-size="9">CSS 4%</text>
+    </g>
   </g>
 
-  <!-- Card 4: Gnostica AI Milestones -->
-  <g transform="translate(690, 70)">
-    <rect class="card" x="0" y="0" width="206" height="168" rx="8" />
-    <text x="16" y="26" class="mono subtle" font-size="10.5" font-weight="700" letter-spacing="0.6">GNOSTICA AI · CTO</text>
-    <text x="16" y="76" class="sans ink" font-size="38" font-weight="800" letter-spacing="-0.5">3D MRI</text>
-    <rect x="16" y="88" width="166" height="20" rx="4" class="gold-pill" />
-    <text x="24" y="101.5" class="mono gold-ink" font-size="10" font-weight="700">TÜBİTAK BiGG EXCELLENCE</text>
-    <text x="16" y="130" class="sans muted" font-size="11.5">Technostartup Badge (2026)</text>
-    <text x="16" y="148" class="mono subtle" font-size="10.5">1st Prize Demo Day · HASAT</text>
-  </g>
-
-  <!-- Footer Architecture Strip -->
-  <text x="24" y="281" class="mono muted" font-size="10.5" letter-spacing="0.4">FOCUS: SYSTEM ARCHITECTURE · AUTOMATED AI &amp; CLOUD/EDGE PIPELINES · 100% LIGHTHOUSE &amp; A11Y · TS / PYTHON / GO</text>
-  <text x="896" y="281" text-anchor="end" class="mono subtle" font-size="10.5" font-weight="600">goker.dev</text>
+  <!-- Footer -->
+  <text x="24" y="368" class="mono muted" font-size="10" letter-spacing="0.3">DATA: GITHUB GRAPHQL · VERCEL WRAPPED 2026 · npm / JSR / PyPI · log/2026.csv (91 LOGS)</text>
+  <text x="896" y="368" text-anchor="end" class="mono subtle" font-size="10" font-weight="600">goker.dev</text>
 </svg>

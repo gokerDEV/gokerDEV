@@ -25,17 +25,26 @@ System architect, computer engineer (PhD), and designer with **25+ years of codi
 
 ---
 
-### 2026 Engineering & Shipping Wrapped
+<!-- RECAP:START -->
+### Activity & Shipping (2024 – 2026)
 
 <p align="center">
-  <a href="https://github.com/gokerDEV/gokerDEV/blob/main/assets/vercel-wrapped-2026.png">
-    <img src="https://raw.githubusercontent.com/gokerDEV/gokerDEV/main/assets/wrapped-2026.svg" alt="Goker Cebeci (@gokerDEV) — 2026 Engineering & Shipping Wrapped: 1,559 GitHub contributions, 512 Vercel deployments (Top 8% worldwide), 784+ GitHub stars, 8,500+ package downloads" width="100%" />
+  <a href="./log/2026.csv">
+    <img src="https://raw.githubusercontent.com/gokerDEV/gokerDEV/main/assets/wrapped-2026.svg" alt="Goker Cebeci (@gokerDEV) — Activity & Shipping (2024–2026): 361 → 1,275 → 1,701 GitHub contributions, 198 active days, 29d streak, 512 Vercel deployments, 784 GitHub stars" width="100%" />
   </a>
 </p>
 
-- **1,559 GitHub contributions in 2026** (`518` public open-source commits + `1,013` private engineering contributions + `14` new repositories; `2,823` total contributions across 2025–2026).
-- **Top 8% of Vercel deployers worldwide** — **512 production deployments** across 12 projects in 2026 (shipping on Vercel since 2019; 250 deployments in peak month June — [view Vercel Wrapped 2026](./assets/vercel-wrapped-2026.png)).
-- **784+ GitHub stars & 195 forks** across 56 public repositories (`123` total personal & organization repositories) and **8,500+ package downloads in 2026** across [npm (`~goker`)](https://www.npmjs.com/~goker), [JSR (`@goker`)](https://jsr.io/@goker), and [PyPI (`goker`)](https://pypi.org/user/goker/).
+| Metric | 2024 | 2025 | 2026 | Notes |
+| :--- | ---: | ---: | ---: | :--- |
+| **GitHub Contributions** | 361 | 1,275 | **1,701** | `+33%` vs 2025 (`642` public + `1,031` private) |
+| **Active Coding Days** | 134d | 149d | **198d** | 54.2% of 2026 (peak day: `2026-06-27`) |
+| **Longest Streak** | 20d | 17d | **29d** | Peak month: `Jul` → `Apr` → **`Dec`** |
+| **New Repositories** | 3 | 11 | **14** | 56 public / 120 total · 784 ★ · 195 forks · 12 repos (10y+) active |
+| **Vercel Deployments** | — | — | **512** | `Top 8%` across 12 projects (since 2019 — [Vercel Wrapped 2026](./assets/vercel-wrapped-2026.png)) |
+| **Package Downloads** | — | — | **8,500+** | [npm (`~goker`)](https://www.npmjs.com/~goker) · [JSR (`@goker`)](https://jsr.io/@goker) · [PyPI (`goker`)](https://pypi.org/user/goker/) |
+
+Chronological 2026 engineering & release log: [`log/2026.csv`](./log/2026.csv) (91 entries, 50 with external links).
+<!-- RECAP:END -->
 
 ---
 

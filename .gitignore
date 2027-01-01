@@ -3,6 +3,11 @@ source.csv
 *.source.csv
 import.py
 
+# Local recap generator & draft trust schema (not pushed to profile repo)
+schemas/
+scripts/
+trust.json
+
 # OS & Python artifacts
 .DS_Store
 __pycache__/
