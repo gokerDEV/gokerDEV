@@ -1,0 +1,9 @@
+# Temporary Chrono import payload
+source.csv
+*.source.csv
+import.py
+
+# OS & Python artifacts
+.DS_Store
+__pycache__/
+*.pyc
