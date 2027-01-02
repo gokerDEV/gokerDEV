@@ -8,7 +8,7 @@
 
 System architect, computer engineer (PhD), and designer with **25+ years of coding experience** (active on GitHub since 2010). Designing end-to-end **automated AI and 3D medical imaging pipelines** across cloud and on-premise edge hardware, engineering **100% Lighthouse, accessible, zero-dependency web tooling** to make the internet better, and building whatever missing tool the workflow demands along the way.
 
-[**goker.dev**](https://goker.dev) · [**gnostica.ai**](https://gnostica.ai) · [**ui.goker.dev**](https://ui.goker.dev) · [**kodkafa.com**](https://kodkafa.com) · [**goker.me**](https://goker.me) · [**goker.art**](https://goker.art) · [**goker.in**](https://goker.in) · [**Google Scholar**](https://scholar.google.com/citations?user=jvCzD28AAAAJ) · [**ORCID**](https://orcid.org/0000-0002-1853-6538) · [**LinkedIn**](https://www.linkedin.com/in/gokercebeci/)
+[**goker.dev**](https://goker.dev) · [**gnostica.ai**](https://gnostica.ai) · [**ui.goker.dev**](https://ui.goker.dev) · [**trustthe.dev**](https://trustthe.dev) · [**kodkafa.com**](https://kodkafa.com) · [**goker.me**](https://goker.me) · [**goker.art**](https://goker.art) · [**goker.in**](https://goker.in) · [**Google Scholar**](https://scholar.google.com/citations?user=jvCzD28AAAAJ) · [**ORCID**](https://orcid.org/0000-0002-1853-6538) · [**LinkedIn**](https://www.linkedin.com/in/gokercebeci/)
 
 ---
 
@@ -48,10 +48,13 @@ Chronological 2026 engineering & release log: [`log/2026.csv`](./log/2026.csv) (
 
 ---
 
-### Zero-Dependency Open Source & UI Registry
+### Zero-Dependency Open Source & Official `@goker` shadcn Registry
 
-- **The Return of the Living Dead ([ui.goker.dev](https://ui.goker.dev))**  
-  Resurrected 15-year-old open-source libraries ([**canvasResize**](https://github.com/gokerDEV/canvasResize) `378★`, [**droparea**](https://github.com/gokerDEV/droparea) `184★`, [**f4player**](https://github.com/gokerDEV/f4player) `117★`, [**flipclock**](https://github.com/gokerDEV/flipclock) `22★`, [**donateme**](https://github.com/gokerDEV/donateme), [**geticon**](https://github.com/gokerDEV/geticon), and [**blackboard**](https://github.com/gokerDEV/blackboard)) as zero-dependency Web Components and copy-paste React adapters for `coss ui`, `shadcn/ui`, and `React Spectrum 2`, plus four interactive browser robotics/ML labs ([gobot](https://gokerdev.github.io/gobot/), [js-mcl](https://gokerdev.github.io/js-mcl/), [k-NN](https://gokerdev.github.io/k-NN/), [ann](https://gokerdev.github.io/ann/)). Full breakdown at [goker.me/the-return-of-the-living-dead](https://goker.me/the-return-of-the-living-dead).
+- **Official `@goker` shadcn/ui Registry ([ui.goker.dev](https://ui.goker.dev))**  
+  Listed in the official [`shadcn/ui` registry directory](https://github.com/shadcn-ui/ui/pull/13517) (`bunx shadcn@latest add @goker/<name>`). Hosts **ReForm v2** (`@goker/re-form` — 15 composable Zod + React Hook Form admin primitives for Base UI, Radix UI, and `coss ui`), **Trust Version** (`@goker/version`), and resurrected 15-year-old zero-dependency Web Components ([**canvasResize**](https://github.com/gokerDEV/canvasResize) `378★`, [**droparea**](https://github.com/gokerDEV/droparea) `184★`, [**f4player**](https://github.com/gokerDEV/f4player) `117★`, [**flipclock**](https://github.com/gokerDEV/flipclock) `22★`, [**donateme**](https://github.com/gokerDEV/donateme), [**geticon**](https://github.com/gokerDEV/geticon), and [**blackboard**](https://github.com/gokerDEV/blackboard)), plus four interactive browser robotics/ML labs ([gobot](https://gokerdev.github.io/gobot/), [js-mcl](https://gokerdev.github.io/js-mcl/), [k-NN](https://gokerdev.github.io/k-NN/), [ann](https://gokerdev.github.io/ann/)). Full breakdown at [goker.me/the-return-of-the-living-dead](https://goker.me/the-return-of-the-living-dead).
+
+- **[Trust the Dev (`trustthe.dev`)](https://trustthe.dev)**  
+  Open `trust.txt/1` plain-text provenance manifest (`/.well-known/trust.txt`) for solo developers, multi-developer teams, and organizations — paired with a transparent live validator (`/api/validate`) and zero-dependency `<trust-version>` component (`@goker/version`).
 
 - **[qr-core](https://github.com/gokerDEV/qr-core) & [qr-code](https://github.com/gokerDEV/qr-code)** (`npm` & `JSR`)  
   Deterministic, zero-dependency QR Code Model 2 encoder and minimal SVG generator for TypeScript and JavaScript, built cleanly from scratch to power generative visual experiments like [Taking QR Codes from Square to Diamond](https://goker.art/qrcode).
